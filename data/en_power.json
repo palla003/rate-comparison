@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-08 07:18",
+ "checked": "2026-12-09 06:05",
  "status": {
-  "EcoFlow": "ok 13",
-  "Jackery": "ok 7",
+  "EcoFlow": "ok 11",
+  "Jackery": "ok 9",
   "ALLPOWERS": "ok 5",
   "VTOMAN": "ok 1",
   "Goal Zero": "ok 3",
@@ -24,7 +24,7 @@
    "pre": false,
    "low30": 599.0,
    "high30": 599.0,
-   "days": 5
+   "days": 6
   },
   {
    "key": "ALLPOWERS|allpowers-r2500-v2-portable-power-station-2500w-1920wh|48261423005849",
@@ -41,7 +41,7 @@
    "pre": false,
    "low30": 649.0,
    "high30": 649.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "VTOMAN|vtoman-jump-1800-portable-power-station|44511480283305",
@@ -58,7 +58,7 @@
    "pre": false,
    "low30": 499.0,
    "high30": 539.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "PECRON|pecron-e3800lfp-portable-power-station-4200w-3840wh|45804485083324",
@@ -75,7 +75,7 @@
    "pre": false,
    "low30": 1399.0,
    "high30": 1399.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "ALLPOWERS|allpowers-r3500-portable-power-station-3200w-3168wh|43598617313433",
@@ -92,7 +92,7 @@
    "pre": false,
    "low30": 1199.0,
    "high30": 1199.0,
-   "days": 25
+   "days": 26
   },
   {
    "key": "PECRON|pecron-f1000lfp-portable-power-station-1500w-960wh|45854615929020",
@@ -109,24 +109,7 @@
    "pre": false,
    "low30": 369.0,
    "high30": 399.0,
-   "days": 26
-  },
-  {
-   "key": "EcoFlow|delta-3800-gen4|67641627803721",
-   "brand": "EcoFlow",
-   "name": "EcoFlow DELTA 3800 Gen4 Portable Power Station",
-   "variant": "DELTA 3800 Gen4",
-   "url": "https://us.ecoflow.com/products/delta-3800-gen4?variant=67641627803721",
-   "price": 1699.0,
-   "was": 2199.0,
-   "wh": 4000.0,
-   "wh_src": "description",
-   "w": 3600.0,
-   "lfp": false,
-   "pre": false,
-   "low30": 1699.0,
-   "high30": 2199.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "ALLPOWERS|allpowers-p1800-portable-power-station-1024wh-1800w|48268416909465",
@@ -143,24 +126,7 @@
    "pre": false,
    "low30": 399.0,
    "high30": 439.0,
-   "days": 26
-  },
-  {
-   "key": "EcoFlow|delta-3000-gen4|67651080061001",
-   "brand": "EcoFlow",
-   "name": "EcoFlow DELTA 3000 Gen4 Portable Power Station",
-   "variant": "DELTA 3000 Gen4",
-   "url": "https://us.ecoflow.com/products/delta-3000-gen4?variant=67651080061001",
-   "price": 1299.0,
-   "was": 1699.0,
-   "wh": 3000.0,
-   "wh_src": "description",
-   "w": 3600.0,
-   "lfp": false,
-   "pre": false,
-   "low30": 1299.0,
-   "high30": 1299.0,
-   "days": 12
+   "days": 27
   },
   {
    "key": "EcoFlow|ecoflow-delta-3-max-portable-power-station-2048wh|55917251526729",
@@ -177,23 +143,6 @@
    "pre": false,
    "low30": 854.0,
    "high30": 899.0,
-   "days": 25
-  },
-  {
-   "key": "EcoFlow|ecoflow-delta-3-ultra-portable-power-station-3072wh|55609357140041",
-   "brand": "EcoFlow",
-   "name": "EcoFlow DELTA 3 Ultra Portable Power Station (3072Wh)",
-   "variant": "DELTA 3 Ultra Portable Power Station (3072Wh)",
-   "url": "https://us.ecoflow.com/products/ecoflow-delta-3-ultra-portable-power-station-3072wh?variant=55609357140041",
-   "price": 1369.0,
-   "was": 1599.0,
-   "wh": 3072.0,
-   "wh_src": "variant",
-   "w": null,
-   "lfp": true,
-   "pre": false,
-   "low30": 1299.0,
-   "high30": 1369.0,
    "days": 26
   },
   {
@@ -211,24 +160,24 @@
    "pre": false,
    "low30": 549.0,
    "high30": 664.05,
-   "days": 26
+   "days": 27
   },
   {
-   "key": "EcoFlow|delta-3-classic-portable-power-station|54691871227977",
+   "key": "EcoFlow|delta-3800-gen4|67641627803721",
    "brand": "EcoFlow",
-   "name": "EcoFlow DELTA 3 Classic Portable Power Station (1024Wh)",
-   "variant": "DELTA 3 Classic (1024Wh)",
-   "url": "https://us.ecoflow.com/products/delta-3-classic-portable-power-station?variant=54691871227977",
-   "price": 479.0,
-   "was": 599.0,
-   "wh": 1024.0,
-   "wh_src": "variant",
-   "w": null,
-   "lfp": true,
+   "name": "EcoFlow DELTA 3800 Gen4 Portable Power Station",
+   "variant": "DELTA 3800 Gen4",
+   "url": "https://us.ecoflow.com/products/delta-3800-gen4?variant=67641627803721",
+   "price": 1899.0,
+   "was": 2199.0,
+   "wh": 4000.0,
+   "wh_src": "description",
+   "w": 3600.0,
+   "lfp": false,
    "pre": false,
-   "low30": 459.0,
-   "high30": 479.0,
-   "days": 26
+   "low30": 1699.0,
+   "high30": 2199.0,
+   "days": 27
   },
   {
    "key": "EcoFlow|river-2-pro-portable-power-station|54320636198985",
@@ -245,7 +194,24 @@
    "pre": false,
    "low30": 349.0,
    "high30": 369.0,
-   "days": 20
+   "days": 21
+  },
+  {
+   "key": "EcoFlow|ecoflow-delta-3-ultra-portable-power-station-3072wh|55609357140041",
+   "brand": "EcoFlow",
+   "name": "EcoFlow DELTA 3 Ultra Portable Power Station (3072Wh)",
+   "variant": "DELTA 3 Ultra Portable Power Station (3072Wh)",
+   "url": "https://us.ecoflow.com/products/ecoflow-delta-3-ultra-portable-power-station-3072wh?variant=55609357140041",
+   "price": 1499.0,
+   "was": 1599.0,
+   "wh": 3072.0,
+   "wh_src": "variant",
+   "w": null,
+   "lfp": true,
+   "pre": false,
+   "low30": 1299.0,
+   "high30": 1499.0,
+   "days": 27
   },
   {
    "key": "Jackery|explorer-2000-v2-portable-power-station|41585656365143",
@@ -262,7 +228,24 @@
    "pre": false,
    "low30": 999.0,
    "high30": 999.0,
-   "days": 26
+   "days": 27
+  },
+  {
+   "key": "EcoFlow|delta-3000-gen4|67651080061001",
+   "brand": "EcoFlow",
+   "name": "EcoFlow DELTA 3000 Gen4 Portable Power Station",
+   "variant": "DELTA 3000 Gen4",
+   "url": "https://us.ecoflow.com/products/delta-3000-gen4?variant=67651080061001",
+   "price": 1499.0,
+   "was": 1699.0,
+   "wh": 3000.0,
+   "wh_src": "description",
+   "w": 3600.0,
+   "lfp": false,
+   "pre": false,
+   "low30": 1299.0,
+   "high30": 1499.0,
+   "days": 13
   },
   {
    "key": "Goal Zero|tank-pro-4000-lifepo4-battery|43238379716777",
@@ -279,41 +262,24 @@
    "pre": false,
    "low30": 1999.95,
    "high30": 1999.95,
-   "days": 26
+   "days": 27
   },
   {
-   "key": "EcoFlow|delta-2-max-portable-power-station|54615943512137",
+   "key": "EcoFlow|delta-3-classic-portable-power-station|54691871227977",
    "brand": "EcoFlow",
-   "name": "EcoFlow DELTA 2 Max Portable Power Station",
-   "variant": "DELTA 2 Max Portable Power Station",
-   "url": "https://us.ecoflow.com/products/delta-2-max-portable-power-station?variant=54615943512137",
-   "price": 1029.0,
-   "was": 1299.0,
-   "wh": 2048.0,
-   "wh_src": "checked",
-   "w": 3400.0,
-   "lfp": true,
-   "pre": false,
-   "low30": 1029.0,
-   "high30": 1029.0,
-   "days": 26
-  },
-  {
-   "key": "EcoFlow|ecoflow-delta-3-ultra-plus-portable-power-station-3072wh|55612118532169",
-   "brand": "EcoFlow",
-   "name": "EcoFlow DELTA 3 Ultra Plus Portable Power Station (3072Wh)",
-   "variant": "DELTA 3 Ultra Plus (3072Wh)",
-   "url": "https://us.ecoflow.com/products/ecoflow-delta-3-ultra-plus-portable-power-station-3072wh?variant=55612118532169",
-   "price": 1599.0,
-   "was": 2199.0,
-   "wh": 3072.0,
+   "name": "EcoFlow DELTA 3 Classic Portable Power Station (1024Wh)",
+   "variant": "DELTA 3 Classic (1024Wh)",
+   "url": "https://us.ecoflow.com/products/delta-3-classic-portable-power-station?variant=54691871227977",
+   "price": 529.0,
+   "was": 599.0,
+   "wh": 1024.0,
    "wh_src": "variant",
    "w": null,
    "lfp": true,
    "pre": false,
-   "low30": 1599.0,
-   "high30": 1599.0,
-   "days": 25
+   "low30": 459.0,
+   "high30": 529.0,
+   "days": 27
   },
   {
    "key": "ALLPOWERS|allpowers-volix-p300-portable-power-station|45857783742617",
@@ -330,7 +296,24 @@
    "pre": false,
    "low30": 139.0,
    "high30": 139.0,
-   "days": 26
+   "days": 27
+  },
+  {
+   "key": "Jackery|jackery-explorer-1000-v2|41738382245975",
+   "brand": "Jackery",
+   "name": "Jackery Portable Power Station Explorer 1000 v2",
+   "variant": "Black / Explorer 1000 v2 Portable Power Station",
+   "url": "https://www.jackery.com/products/jackery-explorer-1000-v2?variant=41738382245975",
+   "price": 559.0,
+   "was": null,
+   "wh": 1024.0,
+   "wh_src": "description",
+   "w": 1500.0,
+   "lfp": false,
+   "pre": false,
+   "low30": 559.0,
+   "high30": 559.0,
+   "days": 1
   },
   {
    "key": "EcoFlow|delta-3-portable-power-station|42015827492937",
@@ -338,7 +321,7 @@
    "name": "EcoFlow DELTA 3 Portable Power Station",
    "variant": "DELTA 3",
    "url": "https://us.ecoflow.com/products/delta-3-portable-power-station?variant=42015827492937",
-   "price": 599.0,
+   "price": 629.0,
    "was": 699.0,
    "wh": 1024.0,
    "wh_src": "checked",
@@ -346,8 +329,8 @@
    "lfp": false,
    "pre": false,
    "low30": 579.0,
-   "high30": 599.0,
-   "days": 26
+   "high30": 629.0,
+   "days": 27
   },
   {
    "key": "EcoFlow|trail-series|67823497576521",
@@ -364,7 +347,7 @@
    "pre": false,
    "low30": 119.0,
    "high30": 119.0,
-   "days": 2
+   "days": 3
   },
   {
    "key": "Jackery|jackery-explorer-1500-v2-portable-power-station|42138492174423",
@@ -381,7 +364,7 @@
    "pre": false,
    "low30": 849.0,
    "high30": 949.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "Jackery|jackery-explorer-1500-ultra-portable-power-station|42447145435223",
@@ -398,7 +381,7 @@
    "pre": false,
    "low30": 1079.0,
    "high30": 1199.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "Jackery|jackery-explorer-300d-portable-power-station|42204275408983",
@@ -415,7 +398,7 @@
    "pre": false,
    "low30": 209.0,
    "high30": 249.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "Jackery|jackery-explorer-300-solarsaga-100w-solar-generator|44213908734039",
@@ -432,7 +415,7 @@
    "pre": false,
    "low30": 289.0,
    "high30": 289.0,
-   "days": 21
+   "days": 22
   },
   {
    "key": "Goal Zero|new-yeti-1000-portable-power-station-lfp-battery|46846798364841",
@@ -449,7 +432,7 @@
    "pre": false,
    "low30": 1199.95,
    "high30": 1199.95,
-   "days": 21
+   "days": 22
   },
   {
    "key": "EcoFlow|river-portable-power-station|41881724354633",
@@ -466,7 +449,7 @@
    "pre": false,
    "low30": 349.0,
    "high30": 349.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "Goal Zero|1-kwh-home-energy-storage-kit|41236728479913",
@@ -483,7 +466,7 @@
    "pre": false,
    "low30": 1649.9,
    "high30": 1649.9,
-   "days": 26
+   "days": 27
   },
   {
    "key": "EcoFlow|river-mini-portable-power-station|39428799987785",
@@ -500,7 +483,7 @@
    "pre": false,
    "low30": 399.0,
    "high30": 399.0,
-   "days": 26
+   "days": 27
   }
  ]
 }
