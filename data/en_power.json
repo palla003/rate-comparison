@@ -1,31 +1,14 @@
 {
- "checked": "2026-12-09 06:05",
+ "checked": "2026-12-10 09:57",
  "status": {
   "EcoFlow": "ok 11",
   "Jackery": "ok 9",
-  "ALLPOWERS": "ok 5",
+  "ALLPOWERS": "ok 6",
   "VTOMAN": "ok 1",
   "Goal Zero": "ok 3",
-  "PECRON": "ok 3"
+  "PECRON": "ok 2"
  },
  "items": [
-  {
-   "key": "PECRON|pecron-f2000lfp-portable-power-station-2400w-1920wh|68052805517411",
-   "brand": "PECRON",
-   "name": "PECRON F2000LFP Portable Power Station 2400W 1920Wh",
-   "variant": "F2000LFP",
-   "url": "https://www.pecron.com/products/pecron-f2000lfp-portable-power-station-2400w-1920wh?variant=68052805517411",
-   "price": 599.0,
-   "was": 999.0,
-   "wh": 1920.0,
-   "wh_src": "title",
-   "w": 2400.0,
-   "lfp": true,
-   "pre": false,
-   "low30": 599.0,
-   "high30": 599.0,
-   "days": 6
-  },
   {
    "key": "ALLPOWERS|allpowers-r2500-v2-portable-power-station-2500w-1920wh|48261423005849",
    "brand": "ALLPOWERS",
@@ -41,7 +24,7 @@
    "pre": false,
    "low30": 649.0,
    "high30": 649.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "VTOMAN|vtoman-jump-1800-portable-power-station|44511480283305",
@@ -58,7 +41,7 @@
    "pre": false,
    "low30": 499.0,
    "high30": 539.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "PECRON|pecron-e3800lfp-portable-power-station-4200w-3840wh|45804485083324",
@@ -75,7 +58,7 @@
    "pre": false,
    "low30": 1399.0,
    "high30": 1399.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "ALLPOWERS|allpowers-r3500-portable-power-station-3200w-3168wh|43598617313433",
@@ -92,7 +75,7 @@
    "pre": false,
    "low30": 1199.0,
    "high30": 1199.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "PECRON|pecron-f1000lfp-portable-power-station-1500w-960wh|45854615929020",
@@ -109,7 +92,7 @@
    "pre": false,
    "low30": 369.0,
    "high30": 399.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "ALLPOWERS|allpowers-p1800-portable-power-station-1024wh-1800w|48268416909465",
@@ -126,7 +109,24 @@
    "pre": false,
    "low30": 399.0,
    "high30": 439.0,
-   "days": 27
+   "days": 28
+  },
+  {
+   "key": "ALLPOWERS|allpowers-r4000-power-station|43392815595673",
+   "brand": "ALLPOWERS",
+   "name": "ALLPOWERS R4000 Portable Power Station | 4000W 3456Wh",
+   "variant": "",
+   "url": "https://iallpowers.com/products/allpowers-r4000-power-station",
+   "price": 1499.0,
+   "was": 3299.0,
+   "wh": 3456.0,
+   "wh_src": "title",
+   "w": 4000.0,
+   "lfp": false,
+   "pre": false,
+   "low30": 1499.0,
+   "high30": 1499.0,
+   "days": 1
   },
   {
    "key": "EcoFlow|ecoflow-delta-3-max-portable-power-station-2048wh|55917251526729",
@@ -143,7 +143,7 @@
    "pre": false,
    "low30": 854.0,
    "high30": 899.0,
-   "days": 26
+   "days": 27
   },
   {
    "key": "ALLPOWERS|allpowers-2400w-portable-power-station|42882903310489",
@@ -160,7 +160,7 @@
    "pre": false,
    "low30": 549.0,
    "high30": 664.05,
-   "days": 27
+   "days": 28
   },
   {
    "key": "EcoFlow|delta-3800-gen4|67641627803721",
@@ -177,7 +177,7 @@
    "pre": false,
    "low30": 1699.0,
    "high30": 2199.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "EcoFlow|river-2-pro-portable-power-station|54320636198985",
@@ -194,7 +194,7 @@
    "pre": false,
    "low30": 349.0,
    "high30": 369.0,
-   "days": 21
+   "days": 22
   },
   {
    "key": "EcoFlow|ecoflow-delta-3-ultra-portable-power-station-3072wh|55609357140041",
@@ -211,7 +211,7 @@
    "pre": false,
    "low30": 1299.0,
    "high30": 1499.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "Jackery|explorer-2000-v2-portable-power-station|41585656365143",
@@ -228,7 +228,7 @@
    "pre": false,
    "low30": 999.0,
    "high30": 999.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "EcoFlow|delta-3000-gen4|67651080061001",
@@ -245,7 +245,7 @@
    "pre": false,
    "low30": 1299.0,
    "high30": 1499.0,
-   "days": 13
+   "days": 14
   },
   {
    "key": "Goal Zero|tank-pro-4000-lifepo4-battery|43238379716777",
@@ -262,7 +262,7 @@
    "pre": false,
    "low30": 1999.95,
    "high30": 1999.95,
-   "days": 27
+   "days": 28
   },
   {
    "key": "EcoFlow|delta-3-classic-portable-power-station|54691871227977",
@@ -279,7 +279,7 @@
    "pre": false,
    "low30": 459.0,
    "high30": 529.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "ALLPOWERS|allpowers-volix-p300-portable-power-station|45857783742617",
@@ -296,7 +296,7 @@
    "pre": false,
    "low30": 139.0,
    "high30": 139.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "Jackery|jackery-explorer-1000-v2|41738382245975",
@@ -313,7 +313,7 @@
    "pre": false,
    "low30": 559.0,
    "high30": 559.0,
-   "days": 1
+   "days": 2
   },
   {
    "key": "EcoFlow|delta-3-portable-power-station|42015827492937",
@@ -330,7 +330,7 @@
    "pre": false,
    "low30": 579.0,
    "high30": 629.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "EcoFlow|trail-series|67823497576521",
@@ -347,7 +347,7 @@
    "pre": false,
    "low30": 119.0,
    "high30": 119.0,
-   "days": 3
+   "days": 4
   },
   {
    "key": "Jackery|jackery-explorer-1500-v2-portable-power-station|42138492174423",
@@ -364,7 +364,7 @@
    "pre": false,
    "low30": 849.0,
    "high30": 949.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "Jackery|jackery-explorer-1500-ultra-portable-power-station|42447145435223",
@@ -381,7 +381,7 @@
    "pre": false,
    "low30": 1079.0,
    "high30": 1199.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "Jackery|jackery-explorer-300d-portable-power-station|42204275408983",
@@ -398,7 +398,7 @@
    "pre": false,
    "low30": 209.0,
    "high30": 249.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "Jackery|jackery-explorer-300-solarsaga-100w-solar-generator|44213908734039",
@@ -415,7 +415,7 @@
    "pre": false,
    "low30": 289.0,
    "high30": 289.0,
-   "days": 22
+   "days": 23
   },
   {
    "key": "Goal Zero|new-yeti-1000-portable-power-station-lfp-battery|46846798364841",
@@ -432,7 +432,7 @@
    "pre": false,
    "low30": 1199.95,
    "high30": 1199.95,
-   "days": 22
+   "days": 23
   },
   {
    "key": "EcoFlow|river-portable-power-station|41881724354633",
@@ -449,7 +449,7 @@
    "pre": false,
    "low30": 349.0,
    "high30": 349.0,
-   "days": 27
+   "days": 28
   },
   {
    "key": "Goal Zero|1-kwh-home-energy-storage-kit|41236728479913",
@@ -466,7 +466,7 @@
    "pre": false,
    "low30": 1649.9,
    "high30": 1649.9,
-   "days": 27
+   "days": 28
   },
   {
    "key": "EcoFlow|river-mini-portable-power-station|39428799987785",
@@ -483,7 +483,7 @@
    "pre": false,
    "low30": 399.0,
    "high30": 399.0,
-   "days": 27
+   "days": 28
   }
  ]
 }
